@@ -124,7 +124,3 @@ cleaning notebook on GitHub — showing the end-to-end pipeline (raw data → Py
 
 - Your Tableau Public link
   **My answer:** https://public.tableau.com/views/DataSciencePractice_17972900338100/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-
-## Conclusions
-
-_Write 3–5 bullet points: what you found, what you recommend, and what you'd do next with more time or data._
